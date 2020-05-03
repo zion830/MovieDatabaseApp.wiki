@@ -15,7 +15,7 @@ val pagingMovieList: LiveData<PagedList<Movie>> =
 	LivePagedListBuilder(pageDataSource, MoviePageDataSource.moviePageConfig).build()
 ```
 
-만약 PagedList<X>를 PagedList<Y>로 변환하고 싶으면 다음과 같이 DataSource 객체에 map이나 mapByPage를 적용하면 된다.
+만약 PagedList<Movie>를 PagedList<MovieUiModel>로 변환하고 싶으면 다음과 같이 DataSource 객체에 map이나 mapByPage를 적용하면 된다.
 
 ```
 private val pageDataSource = MoviePageDataSource.Factory().map<MovieUiModel> { 
