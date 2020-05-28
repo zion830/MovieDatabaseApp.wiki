@@ -1,1 +1,1 @@
-Welcome to the MovieDatabaseApp wiki!
+프로젝트 관련 메모
